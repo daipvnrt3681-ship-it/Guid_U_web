@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>保護者の方へ｜Guide U</title>
-<meta name="description" content="Guide Uの相談には保護者の方も参加できます。18歳未満の方の利用条件、安全対策、録画やチャットの保存期間についてご説明します。">
-<meta property="og:title" content="保護者の方へ｜Guide U">
-<meta property="og:description" content="Guide Uの相談には保護者の方も参加できます。18歳未満の方の利用条件、安全対策、録画やチャットの保存期間についてご説明します。">
+<title>保護者の方へ｜Guide U β版</title>
+<meta name="description" content="志望大学の在学生との相談に、保護者の方も参加できます。β版の利用者を募集しています。ビデオ2,000円、チャット1,500円（30分・税込）。">
+<meta property="og:title" content="保護者の方へ｜Guide U β版">
+<meta property="og:description" content="志望大学の在学生との相談に、保護者の方も参加できます。β版の利用者を募集しています。ビデオ2,000円、チャット1,500円（30分・税込）。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://guideu.jp/parents.html">
 <meta property="og:image" content="https://guideu.jp/assets/icon.png">
@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&text=%CE%B2&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222b">
-<script src="assets/config.js?v=20261222b"></script>
+<link rel="stylesheet" href="assets/site.css?v=20261222c">
+<script src="assets/config.js?v=20261222c"></script>
 </head>
 <body>
 
@@ -38,61 +38,88 @@
   </div>
 </nav>
 
-<header class="hero hero-s">
-  <div class="wrap">
-    <p class="beta"><b data-i18n="beta">β版</b><span data-i18n="h_status">保護者の方も申し込めます</span></p>
-    <h1 data-i18n="h_t">志望大学の在学生との相談に、<br class="wide">保護者の方も参加できます。</h1>
-    <p class="sub" data-i18n="h_s">Guide Uは、お子さまが志望大学の在学生（メンター）と、ビデオかチャットで30分話せる進路相談サービスです。同席は任意で、お子さまだけでも利用できます。申し込みフォームは、高校生と保護者の方で共通です。</p>
-    <div class="btns">
-      <a href="register.html" data-form="apply" class="btn btn-primary" data-i18n="apply">β版に申し込む</a>
-      <a href="#" data-form="qa" class="btn btn-ghost" data-i18n="l_contact">お問い合わせ</a>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="beta"><b data-i18n="beta">β版</b><span data-i18n="h_status">利用者募集中！</span></p>
+      <h1 class="long" data-i18n="h_t">志望大学の在学生との相談に、保護者の方も参加できます。</h1>
+      <p class="sub" data-i18n="h_s">仕送りや就職、毎日の生活のこと。お子さまの志望大学にいま通っている学生に、直接聞けます。同席は任意で、お子さまだけでも利用できます。</p>
+      <p class="hero-price" data-i18n="h_n"><span>30分あたり、</span><span>ビデオ<b>2,000円</b>、</span><span>チャット<b>1,500円</b>（税込）</span></p>
+      <div class="btns">
+        <a href="register.html" data-form="apply" class="btn btn-primary" data-i18n="apply">β版に申し込む</a>
+        <a href="#" data-form="qa" class="btn btn-ghost" data-i18n="l_contact">お問い合わせ</a>
+      </div>
+    </div>
+    <div class="ask">
+      <p class="ask-t" data-i18n="q_t">たとえば、こんなことを聞けます</p>
+      <ul>
+        <li data-i18n="q1">仕送りはいくらですか？バイト代と合わせて、実際に足りていますか？</li>
+        <li data-i18n="q2">「就職に強い」というのは、学部全体の話ですか？一部の学生の話ですか？</li>
+        <li data-i18n="q3">大学で学んだことは、就職活動や将来に役立ちそうですか？</li>
+      </ul>
     </div>
   </div>
 </header>
 
 <section>
   <div class="wrap">
-    <h2 data-i18n="q_t">保護者の方からも、直接聞けます</h2>
+    <h2 data-i18n="f_t">β版の使い方</h2>
+    <p class="lead" data-i18n="f_s">β版は、正式に公開する前の試用版です。実際に大学に通っている学生と相談できます。</p>
+    <ol class="steps">
+      <li><h3 data-i18n="f1_t">フォームで申し込む</h3><p data-i18n="f1_b">話を聞きたい大学や学部と、知りたいことを書いてください。</p></li>
+      <li><h3 data-i18n="f2_t">提示された学生を確認する</h3><p data-i18n="f2_b">運営が、ご希望に添いそうな学生をご提示します。希望に合わなければ、この時点なら無料でキャンセルできます。</p><p class="caution" data-i18n="f2_n">ご提示できる学生がいない場合もあります。</p></li>
+      <li><h3 data-i18n="f3_t">日時を決めて話す</h3><p data-i18n="f3_b">学生が決まったら、相談に使うアプリのURLをお送りします。ビデオ通話かチャットで相談します。保護者の方が一緒に参加することもできます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <h2 data-i18n="p_t">β版の料金</h2>
+    <div class="price-grid">
+      <div>
+        <dl class="price">
+          <div><dt data-i18n="p1">ビデオ相談</dt><dd><b data-i18n="p1v">2,000円</b><span data-i18n="p_u">30分・税込</span></dd></div>
+          <div><dt data-i18n="p2">チャット相談</dt><dd><b data-i18n="p2v">1,500円</b><span data-i18n="p_u">30分・税込</span></dd></div>
+        </dl>
+        <ul class="plain">
+          <li data-i18n="p_n1">入会金や月額料金はありません。</li>
+          <li data-i18n="p_n2">時間は30分単位で計算し、端数は切り上げます。</li>
+          <li data-i18n="p_n3">お支払い方法は、相談する学生が決まったあとにご案内します。</li>
+        </ul>
+      </div>
+      <div id="cancel">
+        <h3 data-i18n="c_t">キャンセル料</h3>
+        <table class="tbl">
+          <tr><th data-i18n="c_h1">相談の開始まで</th><th data-i18n="c_h2">キャンセル料</th></tr>
+          <tr><td data-i18n="c1">24時間以上</td><td data-i18n="c1v">無料</td></tr>
+          <tr><td data-i18n="c2">12時間以上、24時間未満</td><td>25%</td></tr>
+          <tr><td data-i18n="c3">2時間以上、12時間未満</td><td>50%</td></tr>
+          <tr><td data-i18n="c4">2時間未満、無断欠席</td><td>100%</td></tr>
+        </table>
+        <p class="small"><span data-i18n="c_n">メンター（相談相手の学生）の都合で中止になったときは、全額返金します。</span> <a href="#" data-form="booking" data-i18n="c_l">予約・キャンセル・返金のくわしい決まり</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-i18n="s_t">利用の前に知っておいてほしいこと</h2>
     <ul class="points">
-      <li data-i18n="q1">仕送りはいくらですか。バイト代と合わせて、実際に足りていますか。</li>
-      <li data-i18n="q2">「就職に強い」というのは、学部全体の話ですか。一部の学生の話ですか。</li>
-      <li data-i18n="q3">大学で学んだことは、就職活動や将来に役立ちそうですか。</li>
+      <li data-i18n="s1">対象は13歳以上です。18歳未満の方は、保護者の同意が必要です。</li>
+      <li data-i18n="s2">メンターの在籍は、大学のメールアドレスなどで確認しています。</li>
+      <li data-i18n="s3">連絡先やSNSの交換、アプリの外で会う約束は禁止しています。</li>
+      <li data-i18n="s4">ビデオ相談は録画します。録画に同意した場合だけ通話が始まります。</li>
     </ul>
-  </div>
-</section>
-
-<section class="alt" id="safety">
-  <div class="wrap">
-    <h2 data-i18n="s_t">安全のために行っていること</h2>
-    <dl class="defs">
-      <div><dt data-i18n="s1_t">年齢と同意</dt><dd data-i18n="s1_b">対象は13歳以上です。18歳未満の方の利用には、保護者（法定代理人）の同意が必要です。</dd></div>
-      <div><dt data-i18n="s2_t">メンターの確認</dt><dd data-i18n="s2_b">大学のメールアドレスなどで在籍を確認し、行動規範への同意を必須にしています。</dd></div>
-      <div><dt data-i18n="s3_t">禁止していること</dt><dd data-i18n="s3_b">連絡先やSNSの交換、アプリの外での支払い、直接会う誘いは禁止です。チャットに連絡先らしい文言や画像があれば、自動で検知します。</dd></div>
-      <div><dt data-i18n="s4_t">録画</dt><dd data-i18n="s4_b">ビデオ相談は録画します。入室前に同意を確認し、同意がなければ通話は始まりません。</dd></div>
-      <div><dt data-i18n="s5_t">記録の確認</dt><dd data-i18n="s5_b">チャットや録画の内容は、安全確認や要約のためにAIが自動で処理することがあります。人がすべての相談を常に見ているわけではありません。通報などがあったときは、運営が記録を確認することがあります。</dd></div>
-      <div><dt data-i18n="s6_t">通報とブロック</dt><dd data-i18n="s6_b">気になるやりとりは、アプリからブロックや通報ができます。</dd></div>
-    </dl>
-    <p class="small" data-i18n="s_n">これらの対策で、危険を完全に防げるわけではありません。緊急のときは、警察などの公的機関にご相談ください。</p>
-  </div>
-</section>
-
-<section id="data">
-  <div class="wrap">
-    <h2 data-i18n="d_t">記録の保存期間</h2>
-    <table class="tbl narrow">
-      <tr><td data-i18n="d1">ビデオの録画、文字起こし、要約</td><td data-i18n="d1v">原則90日</td></tr>
-      <tr><td data-i18n="d2">チャットの本文</td><td data-i18n="d2v">原則365日</td></tr>
-      <tr><td data-i18n="d3">チャットに添付した画像など</td><td data-i18n="d3v">原則3日</td></tr>
-      <tr><td data-i18n="d4">退会後の個人情報</td><td data-i18n="d4v">原則30日以内に削除または匿名化</td></tr>
-    </table>
-    <p class="small"><span data-i18n="d_n">通報や紛争への対応、法令で必要な場合は、保存期間を延ばすことがあります。カード番号は決済会社のStripeが処理し、Guide Uのサーバーには保存しません。</span> <a href="#" data-form="privacy" data-i18n="d_l">プライバシーポリシーの全文</a></p>
+    <p class="more"><a href="#" data-form="privacy" data-i18n="s_l">録画や個人情報の扱い（プライバシーポリシー）</a></p>
   </div>
 </section>
 
 <section class="closing">
   <div class="wrap">
     <h2 data-i18n="cl_t">β版で、話を聞いてみたい大学を教えてください</h2>
-    <p data-i18n="cl_b">保護者の方も、同じフォームから申し込めます。大学名のほか、学部や学問分野、入試方式の希望も書けます。</p>
+    <p data-i18n="cl_b">申し込みフォームには、大学名のほか、学部や学問分野、入試方式の希望も書けます。</p>
     <div class="btns">
       <a href="register.html" data-form="apply" class="btn btn-white" data-i18n="apply">β版に申し込む</a>
       <a href="#" data-form="qa" class="btn btn-line" data-i18n="l_contact">お問い合わせ</a>
@@ -125,42 +152,52 @@
 
 <script>
 window.I18N_EN = {
-  h_status:"Parents can apply too",
+  h_status:"Users wanted!",
   h_t:"Parents can join the conversation with a current student.",
-  h_s:"With Guide U, your child can talk for 30 minutes, by video or chat, with a student (mentor) at the university they are aiming for. Joining is optional, and your child can also talk on their own. Students and parents use the same application form.",
-  q_t:"You can ask your own questions too",
+  h_s:"Money from home, job hunting, everyday life. Ask a student who attends the university your child is aiming for. Joining is optional, and your child can also talk on their own.",
+  h_n:"<span>Per 30 minutes: </span><span>video <b>¥2,000</b>, </span><span>chat <b>¥1,500</b> (tax included)</span>",
+  q_t:"Questions you could ask",
   q1:"How much do you get from home? Together with part-time pay, is it really enough?",
   q2:"When people say the university is “good for jobs”, is that the whole faculty or only some students?",
   q3:"Does what you've studied look useful for job hunting and your future?",
-  s_t:"What we do for safety",
-  s1_t:"Age and consent",
-  s1_b:"Guide U is for ages 13 and up. Users under 18 need the consent of a parent or legal guardian.",
-  s2_t:"Checking mentors",
-  s2_b:"We confirm enrollment using a university email address or another method, and every mentor must agree to our code of conduct.",
-  s3_t:"What is not allowed",
-  s3_b:"Exchanging contact details or social media accounts, paying outside the app, and inviting someone to meet in person are prohibited. Text or images in chat that look like contact details are detected automatically.",
-  s4_t:"Recording",
-  s4_b:"Video sessions are recorded. We ask for consent before entry, and the call does not start without it.",
-  s5_t:"Checking records",
-  s5_b:"AI may automatically process chats and recordings for safety checks and summaries. People do not watch every session at all times. If there is a report or similar concern, our team may check the records.",
-  s6_t:"Report and block",
-  s6_b:"You can block or report a worrying exchange from the app.",
-  s_n:"These measures cannot prevent every danger. In an emergency, contact the police or another public authority.",
-  d_t:"How long we keep records",
-  d1:"Video recordings, transcripts and summaries",
-  d1v:"90 days as a rule",
-  d2:"Chat messages",
-  d2v:"365 days as a rule",
-  d3:"Images and files attached to chat",
-  d3v:"3 days as a rule",
-  d4:"Personal data after you close your account",
-  d4v:"Deleted or anonymized within 30 days as a rule",
-  d_n:"We may keep records longer to handle reports or disputes, or when the law requires it. Card numbers are processed by Stripe and are not stored on Guide U's servers.",
-  d_l:"Full privacy policy",
+  f_t:"How the beta works",
+  f_s:"The beta is a trial version before our official launch. You talk with a real, current university student.",
+  f1_t:"Apply with the form",
+  f1_b:"Tell us the university or faculty you want to hear about and what you want to know.",
+  f2_t:"Check the student we suggest",
+  f2_b:"We suggest a student who seems to fit what you asked for. If they aren't right for you, you can cancel at this point for free.",
+  f2_n:"Sometimes we may have no student to suggest.",
+  f3_t:"Pick a time and talk",
+  f3_b:"Once you've decided on a student, we send the URL of the app you'll use. Talk by video call or chat. A parent or guardian can join you.",
+  p_t:"Beta pricing",
+  p1:"Video",
+  p1v:"¥2,000",
+  p2:"Chat",
+  p2v:"¥1,500",
+  p_u:"30 min, tax included",
+  p_n1:"There is no sign-up or monthly fee.",
+  p_n2:"Time is counted in 30-minute units, rounded up.",
+  p_n3:"We'll tell you how to pay once you've decided on a student.",
+  c_t:"Cancellation fees",
+  c_h1:"Time before the start",
+  c_h2:"Fee",
+  c1:"24 hours or more",
+  c1v:"Free",
+  c2:"12 to under 24 hours",
+  c3:"2 to under 12 hours",
+  c4:"Under 2 hours, or no-show",
+  c_n:"If your mentor (the student you were going to talk to) cancels, you get a full refund.",
+  c_l:"Full booking, cancellation and refund rules",
+  s_t:"Before you use Guide U",
+  s1:"Guide U is for ages 13 and up. If you are under 18, you need a parent or guardian's consent.",
+  s2:"We check that mentors are enrolled, using their university email address or another method.",
+  s3:"Exchanging contact details or social media accounts, and arranging to meet outside the app, are not allowed.",
+  s4:"Video sessions are recorded. The call starts only if you agree to the recording.",
+  s_l:"How we handle recordings and personal data (Privacy Policy)",
   cl_t:"Join the beta and tell us which university you want to hear about",
-  cl_b:"Parents apply with the same form. You can name a university, a faculty, a field of study, or a type of entrance exam."
+  cl_b:"On the application form you can name a university, a faculty, a field of study, or a type of entrance exam."
 };
 </script>
-<script src="assets/site.js?v=20261222b"></script>
+<script src="assets/site.js?v=20261222c"></script>
 </body>
 </html>

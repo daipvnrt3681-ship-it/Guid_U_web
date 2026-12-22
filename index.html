@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&text=%CE%B2&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222b">
-<script src="assets/config.js?v=20261222b"></script>
+<link rel="stylesheet" href="assets/site.css?v=20261222c">
+<script src="assets/config.js?v=20261222c"></script>
 </head>
 <body>
 
@@ -41,14 +41,14 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="beta"><b data-i18n="beta">β版</b><span data-i18n="h_status">利用者を募集しています</span></p>
+      <p class="beta"><b data-i18n="beta">β版</b><span data-i18n="h_status">利用者募集中！</span></p>
       <h1 data-i18n="h_t">志望大学の在学生と、<br>30分話せる。</h1>
       <p class="sub" data-i18n="h_s">授業や課題、サークルとバイトの両立、一人暮らしのこと。大学のサイトやオープンキャンパスではわからなかったことを、いま通っている学生に直接聞けます。</p>
+      <p class="hero-price" data-i18n="h_n"><span>30分あたり、</span><span>ビデオ<b>2,000円</b>、</span><span>チャット<b>1,500円</b>（税込）</span></p>
       <div class="btns">
         <a href="register.html" data-form="apply" class="btn btn-primary" data-i18n="apply">β版に申し込む</a>
         <a href="#" data-form="qa" class="btn btn-ghost" data-i18n="l_contact">お問い合わせ</a>
       </div>
-      <p class="hero-note" data-i18n="h_n">30分あたり、ビデオ2,000円、チャット1,500円（税込）。申し込みだけなら料金はかかりません。</p>
     </div>
     <div class="ask">
       <p class="ask-t" data-i18n="q_t">たとえば、こんなことを聞けます</p>
@@ -62,14 +62,15 @@
   </div>
 </header>
 
+
 <section>
   <div class="wrap">
     <h2 data-i18n="f_t">β版の使い方</h2>
-    <p class="lead" data-i18n="f_s">β版は、正式に公開する前の試用版です。実際に大学に通っている学生と相談できます。高校生の方も保護者の方も、同じフォームから申し込めます。</p>
+    <p class="lead" data-i18n="f_s">β版は、正式に公開する前の試用版です。実際に大学に通っている学生と相談できます。</p>
     <ol class="steps">
       <li><h3 data-i18n="f1_t">フォームで申し込む</h3><p data-i18n="f1_b">話を聞きたい大学や学部と、知りたいことを書いてください。</p></li>
-      <li><h3 data-i18n="f2_t">運営が在学生を探す</h3><p data-i18n="f2_b">希望に合う学生が見つかったらご連絡し、相談に使うアプリのURLをお送りします。</p></li>
-      <li><h3 data-i18n="f3_t">日時を決めて話す</h3><p data-i18n="f3_b">ビデオ通話かチャットで相談します。保護者の方が一緒に参加することもできます。</p></li>
+      <li><h3 data-i18n="f2_t">提示された学生を確認する</h3><p data-i18n="f2_b">運営が、ご希望に添いそうな学生をご提示します。希望に合わなければ、この時点なら無料でキャンセルできます。</p><p class="caution" data-i18n="f2_n">ご提示できる学生がいない場合もあります。</p></li>
+      <li><h3 data-i18n="f3_t">日時を決めて話す</h3><p data-i18n="f3_b">学生が決まったら、相談に使うアプリのURLをお送りします。ビデオ通話かチャットで相談します。保護者の方が一緒に参加することもできます。</p></li>
     </ol>
   </div>
 </section>
@@ -86,7 +87,7 @@
         <ul class="plain">
           <li data-i18n="p_n1">入会金や月額料金はありません。</li>
           <li data-i18n="p_n2">時間は30分単位で計算し、端数は切り上げます。</li>
-          <li data-i18n="p_n3">お支払いはクレジットカードなど（Stripe経由）です。予約が決まってから手続きをしていただきます。</li>
+          <li data-i18n="p_n3">お支払い方法は、相談する学生が決まったあとにご案内します。</li>
         </ul>
       </div>
       <div id="cancel">
@@ -113,7 +114,7 @@
       <li data-i18n="s3">連絡先やSNSの交換、アプリの外で会う約束は禁止しています。</li>
       <li data-i18n="s4">ビデオ相談は録画します。録画に同意した場合だけ通話が始まります。</li>
     </ul>
-    <p class="more"><a href="parents.html" data-i18n="s_l">安全対策とデータの扱いをくわしく見る</a></p>
+    <p class="more"><a href="#" data-form="privacy" data-i18n="s_l">録画や個人情報の扱い（プライバシーポリシー）</a></p>
   </div>
 </section>
 
@@ -153,23 +154,24 @@
 
 <script>
 window.I18N_EN = {
-  h_status:"Now open for users",
+  h_status:"Users wanted!",
   h_t:"Talk for 30 minutes with a student at the university you're aiming for.",
   h_s:"Classes and assignments, juggling clubs and part-time work, living alone. Ask a current student directly about the things you couldn't find out from the university website or an open campus.",
-  h_n:"Per 30 minutes: ¥2,000 by video, ¥1,500 by chat (tax included). Applying costs nothing.",
+  h_n:"<span>Per 30 minutes: </span><span>video <b>¥2,000</b>, </span><span>chat <b>¥1,500</b> (tax included)</span>",
   q_t:"Questions you could ask",
   q1:"If you do classes, a club and a part-time job, what does your week look like?",
   q2:"How useful have your first- and second-year classes been since you joined a lab?",
   q3:"I heard your department puts a lot into English. Can you actually speak it now?",
   q4:"How much money from home do you need to live on your own?",
   f_t:"How the beta works",
-  f_s:"The beta is a trial version before our official launch. You talk with a real, current university student. Students and parents apply with the same form.",
+  f_s:"The beta is a trial version before our official launch. You talk with a real, current university student.",
   f1_t:"Apply with the form",
   f1_b:"Tell us the university or faculty you want to hear about and what you want to know.",
-  f2_t:"We look for a student",
-  f2_b:"When we find a good match, we contact you and send the URL of the app you'll use.",
+  f2_t:"Check the student we suggest",
+  f2_b:"We suggest a student who seems to fit what you asked for. If they aren't right for you, you can cancel at this point for free.",
+  f2_n:"Sometimes we may have no student to suggest.",
   f3_t:"Pick a time and talk",
-  f3_b:"Talk by video call or chat. A parent or guardian can join you.",
+  f3_b:"Once you've decided on a student, we send the URL of the app you'll use. Talk by video call or chat. A parent or guardian can join you.",
   p_t:"Beta pricing",
   p1:"Video",
   p1v:"¥2,000",
@@ -178,7 +180,7 @@ window.I18N_EN = {
   p_u:"30 min, tax included",
   p_n1:"There is no sign-up or monthly fee.",
   p_n2:"Time is counted in 30-minute units, rounded up.",
-  p_n3:"Pay by credit card and other methods through Stripe, after your booking is confirmed.",
+  p_n3:"We'll tell you how to pay once you've decided on a student.",
   c_t:"Cancellation fees",
   c_h1:"Time before the start",
   c_h2:"Fee",
@@ -194,11 +196,11 @@ window.I18N_EN = {
   s2:"We check that mentors are enrolled, using their university email address or another method.",
   s3:"Exchanging contact details or social media accounts, and arranging to meet outside the app, are not allowed.",
   s4:"Video sessions are recorded. The call starts only if you agree to the recording.",
-  s_l:"More about safety and how we handle data",
+  s_l:"How we handle recordings and personal data (Privacy Policy)",
   cl_t:"Join the beta and tell us which university you want to hear about",
   cl_b:"On the application form you can name a university, a faculty, a field of study, or a type of entrance exam."
 };
 </script>
-<script src="assets/site.js?v=20261222b"></script>
+<script src="assets/site.js?v=20261222c"></script>
 </body>
 </html>
