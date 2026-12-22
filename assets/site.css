@@ -95,6 +95,7 @@ section>.wrap>.price{margin-top:20px}
 .plain{margin-top:18px;max-width:46em}
 .plain li{font-size:14.5px;color:var(--muted);padding-left:1em;text-indent:-1em;margin-top:6px}
 .plain li::before{content:"・"}
+.plain .key{color:var(--text);font-weight:700;font-size:16px}
 
 /* 表 */
 .tbl-wrap{overflow-x:auto}
@@ -113,7 +114,7 @@ section>.wrap>.price{margin-top:20px}
 
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .two h2{font-size:21px}
-.two .btn{margin-top:22px}
+.lead+.btn{margin-top:22px}
 
 /* よくある質問 */
 .faq h2{font-size:21px;margin:52px 0 8px}
@@ -155,6 +156,6 @@ footer{padding:36px 0 32px;font-size:14px;color:var(--muted)}
 @media(max-width:430px){
   .hero .btns .btn,.closing .btns .btn{width:100%}
   .nav-in{gap:8px}
-  .nav-links{gap:0;justify-content:space-between;font-size:12.5px}
+  .nav-links{gap:24px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

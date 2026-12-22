@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&text=%CE%B2&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222c">
-<script src="assets/config.js?v=20261222c"></script>
+<link rel="stylesheet" href="assets/site.css?v=20261222d">
+<script src="assets/config.js?v=20261222d"></script>
 </head>
 <body>
 
@@ -28,7 +28,6 @@
     <div class="nav-links">
       <a href="index.html" data-i18n="nav_student">高校生の方へ</a>
       <a href="parents.html" class="current" aria-current="page" data-i18n="nav_parent">保護者の方へ</a>
-      <a href="mentor.html" data-i18n="nav_mentor">大学生の方へ</a>
       <a href="faq.html" data-i18n="nav_faq">よくある質問</a>
     </div>
     <div class="nav-cta">
@@ -66,7 +65,7 @@
     <h2 data-i18n="f_t">β版の使い方</h2>
     <p class="lead" data-i18n="f_s">β版は、正式に公開する前の試用版です。実際に大学に通っている学生と相談できます。</p>
     <ol class="steps">
-      <li><h3 data-i18n="f1_t">フォームで申し込む</h3><p data-i18n="f1_b">話を聞きたい大学や学部と、知りたいことを書いてください。</p></li>
+      <li><h3 data-i18n="f1_t">フォームで申し込む</h3><p data-i18n="f1_b">話を聞きたい大学や学部と、知りたいことを書いてください。申し込みは無料です。</p></li>
       <li><h3 data-i18n="f2_t">提示された学生を確認する</h3><p data-i18n="f2_b">運営が、ご希望に添いそうな学生をご提示します。希望に合わなければ、この時点なら無料でキャンセルできます。</p><p class="caution" data-i18n="f2_n">ご提示できる学生がいない場合もあります。</p></li>
       <li><h3 data-i18n="f3_t">日時を決めて話す</h3><p data-i18n="f3_b">学生が決まったら、相談に使うアプリのURLをお送りします。ビデオ通話かチャットで相談します。保護者の方が一緒に参加することもできます。</p></li>
     </ol>
@@ -83,6 +82,7 @@
           <div><dt data-i18n="p2">チャット相談</dt><dd><b data-i18n="p2v">1,500円</b><span data-i18n="p_u">30分・税込</span></dd></div>
         </dl>
         <ul class="plain">
+          <li class="key" data-i18n="p_n0">申し込みは無料です。料金は、相談が終わったあとにお支払いいただきます。</li>
           <li data-i18n="p_n1">入会金や月額料金はありません。</li>
           <li data-i18n="p_n2">時間は30分単位で計算し、端数は切り上げます。</li>
           <li data-i18n="p_n3">お支払い方法は、相談する学生が決まったあとにご案内します。</li>
@@ -97,7 +97,7 @@
           <tr><td data-i18n="c3">2時間以上、12時間未満</td><td>50%</td></tr>
           <tr><td data-i18n="c4">2時間未満、無断欠席</td><td>100%</td></tr>
         </table>
-        <p class="small"><span data-i18n="c_n">メンター（相談相手の学生）の都合で中止になったときは、全額返金します。</span> <a href="#" data-form="booking" data-i18n="c_l">予約・キャンセル・返金のくわしい決まり</a></p>
+        <p class="small"><span data-i18n="c_n">メンター（相談相手の学生）の都合で中止になったときは、料金はかかりません。</span> <a href="#" data-form="booking" data-i18n="c_l">予約・キャンセル・返金のくわしい決まり</a></p>
       </div>
     </div>
   </div>
@@ -133,7 +133,6 @@
     <div class="foot-links">
       <a href="index.html" data-i18n="nav_student">高校生の方へ</a>
       <a href="parents.html" data-i18n="nav_parent">保護者の方へ</a>
-      <a href="mentor.html" data-i18n="nav_mentor">大学生の方へ</a>
       <a href="faq.html" data-i18n="nav_faq">よくある質問</a>
       <a href="#" data-form="qa" data-i18n="l_contact">お問い合わせ</a>
       <a href="#" data-form="instagram">Instagram</a>
@@ -163,7 +162,7 @@ window.I18N_EN = {
   f_t:"How the beta works",
   f_s:"The beta is a trial version before our official launch. You talk with a real, current university student.",
   f1_t:"Apply with the form",
-  f1_b:"Tell us the university or faculty you want to hear about and what you want to know.",
+  f1_b:"Tell us the university or faculty you want to hear about and what you want to know. Applying is free.",
   f2_t:"Check the student we suggest",
   f2_b:"We suggest a student who seems to fit what you asked for. If they aren't right for you, you can cancel at this point for free.",
   f2_n:"Sometimes we may have no student to suggest.",
@@ -175,6 +174,7 @@ window.I18N_EN = {
   p2:"Chat",
   p2v:"¥1,500",
   p_u:"30 min, tax included",
+  p_n0:"Applying is free. You pay after the session.",
   p_n1:"There is no sign-up or monthly fee.",
   p_n2:"Time is counted in 30-minute units, rounded up.",
   p_n3:"We'll tell you how to pay once you've decided on a student.",
@@ -186,7 +186,7 @@ window.I18N_EN = {
   c2:"12 to under 24 hours",
   c3:"2 to under 12 hours",
   c4:"Under 2 hours, or no-show",
-  c_n:"If your mentor (the student you were going to talk to) cancels, you get a full refund.",
+  c_n:"If your mentor (the student you were going to talk to) cancels, you pay nothing.",
   c_l:"Full booking, cancellation and refund rules",
   s_t:"Before you use Guide U",
   s1:"Guide U is for ages 13 and up. If you are under 18, you need a parent or guardian's consent.",
@@ -198,6 +198,6 @@ window.I18N_EN = {
   cl_b:"On the application form you can name a university, a faculty, a field of study, or a type of entrance exam."
 };
 </script>
-<script src="assets/site.js?v=20261222c"></script>
+<script src="assets/site.js?v=20261222d"></script>
 </body>
 </html>
