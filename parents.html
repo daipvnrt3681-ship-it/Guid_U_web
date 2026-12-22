@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&text=%CE%B2&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222e">
-<script src="assets/config.js?v=20261222e"></script>
+<link rel="stylesheet" href="assets/site.css?v=20261222f">
+<script src="assets/config.js?v=20261222f"></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
     <p class="lead" data-i18n="f_s">β版は、正式に公開する前の試用版です。実際に大学に通っている学生と相談できます。</p>
     <ol class="steps">
       <li><h3 data-i18n="f1_t">フォームで申し込む</h3><p data-i18n="f1_b">話を聞きたい大学や学部と、知りたいことを書いてください。申し込みは無料です。</p></li>
-      <li><h3 data-i18n="f2_t">提示された学生を確認する</h3><p data-i18n="f2_b">運営が、ご希望に添いそうな学生をご提示します。希望に合わなければ、この時点なら無料でキャンセルできます。</p><p class="caution" data-i18n="f2_n">※ご提示できる学生がいない場合もあります。</p></li>
+      <li><h3 data-i18n="f2_t">提示された学生を確認する</h3><p data-i18n="f2_b">申し込みから1週間以内にご連絡し、ご希望に添いそうな学生をご提示します。希望に合わなければ、この時点なら無料でキャンセルできます。</p><p class="caution" data-i18n="f2_n">※ご提示できる学生がいない場合もあります。</p></li>
       <li><h3 data-i18n="f3_t">日時を決めて話す</h3><p data-i18n="f3_b">学生が決まったら、相談に使うアプリのURLをお送りします。アプリ内で日時を確定し、ビデオ通話かチャットで相談します。保護者の方が一緒に参加することもできます。面談実施後にお支払いをしていただきます。</p></li>
     </ol>
   </div>
@@ -91,11 +91,9 @@
       <div id="cancel">
         <h3 data-i18n="c_t">キャンセル料</h3>
         <table class="tbl">
-          <tr><th data-i18n="c_h1">相談の開始まで</th><th data-i18n="c_h2">キャンセル料</th></tr>
-          <tr><td data-i18n="c1">24時間以上</td><td data-i18n="c1v">無料</td></tr>
-          <tr><td data-i18n="c2">12時間以上、24時間未満</td><td>25%</td></tr>
-          <tr><td data-i18n="c3">2時間以上、12時間未満</td><td>50%</td></tr>
-          <tr><td data-i18n="c4">2時間未満、無断欠席</td><td>100%</td></tr>
+          <tr><th data-i18n="c_h1">キャンセルする日</th><th data-i18n="c_h2">キャンセル料</th></tr>
+          <tr><td data-i18n="c1">相談の前日まで</td><td data-i18n="c1v">無料</td></tr>
+          <tr><td data-i18n="c2">相談の当日、無断欠席</td><td data-i18n="c2v">料金の全額</td></tr>
         </table>
         <p class="small"><span data-i18n="c_n">メンター（相談相手の学生）の都合で中止になったときは、料金はかかりません。</span> <a href="#" data-form="booking" data-i18n="c_l">予約・キャンセル・返金のくわしい決まり</a></p>
       </div>
@@ -103,7 +101,14 @@
   </div>
 </section>
 
-<section>
+<section id="about">
+  <div class="wrap">
+    <h2 data-i18n="o_t">東京科学大学の学生が運営しています</h2>
+    <p class="lead"><span data-i18n="o_b">Guide Uは、起業家育成プログラム「リーンローンチパッド」の全国大会2027に、東京科学大学代表として出場します。</span> <a href="https://startupbrain.jp/news/w95BAwcP" target="_blank" rel="noopener" data-i18n="o_l">全国大会の出場チーム一覧（主催者のサイト）</a></p>
+  </div>
+</section>
+
+<section class="alt">
   <div class="wrap">
     <h2 data-i18n="s_t">利用の前に知っておいてほしいこと</h2>
     <ul class="points">
@@ -164,7 +169,7 @@ window.I18N_EN = {
   f1_t:"Apply with the form",
   f1_b:"Tell us the university or faculty you want to hear about and what you want to know. Applying is free.",
   f2_t:"Check the student we suggest",
-  f2_b:"We suggest a student who seems to fit what you asked for. If they aren't right for you, you can cancel at this point for free.",
+  f2_b:"We contact you within a week of your application and suggest a student who seems to fit what you asked for. If they aren't right for you, you can cancel at this point for free.",
   f2_n:"Note: sometimes we may have no student to suggest.",
   f3_t:"Pick a time and talk",
   f3_b:"Once you've decided on a student, we send the URL of the app you'll use. Set the time in the app, then talk by video call or chat. A parent or guardian can join you. You pay after the session.",
@@ -179,15 +184,17 @@ window.I18N_EN = {
   p_n2:"Time is counted in 30-minute units, rounded up.",
   p_n3:"We'll tell you how to pay once you've decided on a student.",
   c_t:"Cancellation fees",
-  c_h1:"Time before the start",
+  c_h1:"When you cancel",
   c_h2:"Fee",
-  c1:"24 hours or more",
+  c1:"Up to the day before",
   c1v:"Free",
-  c2:"12 to under 24 hours",
-  c3:"2 to under 12 hours",
-  c4:"Under 2 hours, or no-show",
+  c2:"On the day, or no-show",
+  c2v:"Full price",
   c_n:"If your mentor (the student you were going to talk to) cancels, you pay nothing.",
   c_l:"Full booking, cancellation and refund rules",
+  o_t:"Run by students at Institute of Science Tokyo",
+  o_b:"Guide U will compete in the 2027 national finals of the Lean LaunchPad entrepreneurship program, representing Institute of Science Tokyo.",
+  o_l:"List of teams in the finals (organizer's website, in Japanese)",
   s_t:"Before you use Guide U",
   s1:"Guide U is for ages 13 and up. If you are under 18, you need a parent or guardian's consent.",
   s2:"We check that mentors are enrolled, using their university email address or another method.",
@@ -198,6 +205,6 @@ window.I18N_EN = {
   cl_b:"On the application form you can name a university, a faculty, a field of study, or a type of entrance exam."
 };
 </script>
-<script src="assets/site.js?v=20261222e"></script>
+<script src="assets/site.js?v=20261222f"></script>
 </body>
 </html>

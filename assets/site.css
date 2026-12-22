@@ -26,7 +26,7 @@ h2{font-size:clamp(23px,3.2vw,30px);font-weight:900;line-height:1.45}
 h3{font-size:17px;font-weight:700;line-height:1.5}
 .lead{color:var(--muted);margin-top:12px;max-width:42em}
 .small{font-size:14px;color:var(--muted);margin-top:16px;max-width:52em}
-.small a,.more a,details .a a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.small a,.lead a,.more a,details .a a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
 
 /* ナビ */
 nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
