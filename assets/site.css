@@ -8,8 +8,7 @@
   --text:#1e2f2b;
   --muted:#4f625e;
   --line:#d5e2df;
-  --amber:#f7b13c;         /* β版の表示だけに使う */
-  --orange:#d4570a;        /* 見出しの強調に使う */
+  --amber:#f7b13c;         /* β版の表示と、見出しの強調に使う */
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -70,7 +69,7 @@ nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var
 .hero-price{margin-top:24px;font-size:clamp(19px,2.2vw,22px);font-weight:700;line-height:1.6}
 .hero-price span{display:inline-block;white-space:pre}
 .hero-price b{font-size:1.35em;font-weight:900;color:var(--teal-800)}
-.hero h1 .pop{color:var(--orange)}
+.hero h1 .pop{color:var(--amber)}
 .h-sub{margin-top:10px;font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.5}
 
 /* 質問の例（チャットの吹き出し） */
